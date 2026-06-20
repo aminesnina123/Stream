@@ -1,0 +1,6 @@
+{
+  "name": "بث الملاعب",
+  "description": "تطبيق بث شاشة الهاتف مباشر ومزدوج إلى فيسبوك، يوتيوب، وتيكتوك في آن واحد مع لوحة تحرير وإضافة شعارات الأندية، والعداد الزمني المباشر للمباريات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
